@@ -1,0 +1,26 @@
+{
+  "next_account_number": 1008,
+  "accounts": {
+    "1007": {
+      "account_number": "1007",
+      "account_holder": "chitransh",
+      "pin": "0909",
+      "balance": 12200.0,
+      "transactions": [
+        {
+          "date": "2025-09-22 14:15",
+          "type": "Deposit",
+          "amount": 2599.0,
+          "balance": 12599.0
+        },
+        {
+          "date": "2025-09-22 14:15",
+          "type": "Withdrawal",
+          "amount": -399.0,
+          "balance": 12200.0
+        }
+      ],
+      "created_date": "2025-09-22"
+    }
+  }
+}
